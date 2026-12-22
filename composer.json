@@ -16,7 +16,7 @@
     "ext-curl": "*",
     "ext-json": "*",
     "ext-openssl": "*",
-    "paragonie/easyrsa": "^0.6.0",
+    "phpseclib/phpseclib": "^2.0",
     "mt-ks/easy-json-mapper": "^1.0"
   },
   "autoload": {
