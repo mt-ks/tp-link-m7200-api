@@ -1,6 +1,16 @@
 # TP-LINK M7000 - M7200 Modem API
 tpMIFI 4G LTE Modem API.
 
+### Installation
+```bash
+composer require mehmetbeyhz/tp-link-m7200-api:dev-master
+```
+Two dependencies (`mehmetbeyhz/mclient`, `mehmetbeyhz/easy-json-mapper`) are only published as `dev-master`,
+so your project's `composer.json` needs `"minimum-stability": "dev"` and `"prefer-stable": true`.
+
+### License
+MIT, see [LICENSE](LICENSE).
+
 ### Login and reboot device
 ```php 
 $tp = new \TPLink\TPLinkM7200("MODEM_PASSWORD");
