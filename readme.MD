@@ -3,10 +3,8 @@ tpMIFI 4G LTE Modem API.
 
 ### Installation
 ```bash
-composer require mehmetbeyhz/tp-link-m7200-api:dev-master
+composer require mt-ks/tp-link-m7200-api
 ```
-Two dependencies (`mehmetbeyhz/mclient`, `mehmetbeyhz/easy-json-mapper`) are only published as `dev-master`,
-so your project's `composer.json` needs `"minimum-stability": "dev"` and `"prefer-stable": true`.
 
 ### License
 MIT, see [LICENSE](LICENSE).

@@ -1,5 +1,5 @@
 {
-  "name": "mehmetbeyhz/tp-link-m7200-api",
+  "name": "mt-ks/tp-link-m7200-api",
   "description": "TP-Link M7200 / M7000 4G LTE mobile Wi-Fi (MiFi) modem API",
   "type": "library",
   "license": "MIT",
@@ -12,12 +12,12 @@
     }
   ],
   "require": {
-    "mehmetbeyhz/mclient": "dev-master",
+    "mt-ks/mclient": "^1.1",
     "ext-curl": "*",
     "ext-json": "*",
     "ext-openssl": "*",
     "paragonie/easyrsa": "^0.6.0",
-    "mehmetbeyhz/easy-json-mapper": "dev-master"
+    "mt-ks/easy-json-mapper": "^1.0"
   },
   "autoload": {
     "psr-4": {
