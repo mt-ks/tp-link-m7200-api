@@ -1,6 +1,16 @@
 {
   "name": "mehmetbeyhz/tp-link-m7200-api",
-  "description": "TPLink modem API",
+  "description": "TP-Link M7200 / M7000 4G LTE mobile Wi-Fi (MiFi) modem API",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["tp-link", "tplink", "m7200", "m7000", "mifi", "lte", "modem"],
+  "homepage": "https://github.com/mt-ks/tp-link-m7200-api",
+  "authors": [
+    {
+      "name": "mt-ks",
+      "homepage": "https://github.com/mt-ks"
+    }
+  ],
   "require": {
     "mehmetbeyhz/mclient": "dev-master",
     "ext-curl": "*",
